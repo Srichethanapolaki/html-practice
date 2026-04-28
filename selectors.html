@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Selectors UI Demo</title>
+
+<style>
+
+/* 🌼 Page Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #fff9c4, #fffde7);
+    color: #444;
+}
+
+/* 🧾 Container */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* 🎯 Heading */
+h1 {
+    text-align: center;
+    color: #b8860b;
+}
+
+/* 📦 Card Style */
+.card {
+    background: #ffffff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* ✨ Hover Effect */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* 🎨 Element Selector */
+p {
+    font-size: 16px;
+}
+
+/* 🔴 ID Selector */
+#special {
+    background: #fff3a0;
+}
+
+/* 🟢 Class Selector */
+.highlight {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+/* 🔵 Group Selector */
+h2, h3 {
+    color: #d4a017;
+}
+
+/* 🧠 Descendant Selector */
+.card p {
+    color: #555;
+}
+
+/* 🚀 Child Selector */
+.card > span {
+    color: #e67e22;
+}
+
+/* 🎯 Button */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #fbc02d;
+    color: #333;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* 🔥 Hover */
+button:hover {
+    background: #f57f17;
+    color: white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌼 CSS Selectors Showcase</h1>
+
+<div class="card">
+    <h2>Element Selector</h2>
+    <p>This paragraph is styled using element selector.</p>
+</div>
+
+<div class="card" id="special">
+    <h2>ID Selector</h2>
+    <p>This card uses an ID selector.</p>
+</div>
+
+<div class="card">
+    <h2>Class Selector</h2>
+    <p class="highlight">This text uses a class selector.</p>
+</div>
+
+<div class="card">
+    <h2>Descendant Selector</h2>
+    <p>This paragraph is inside a card.</p>
+</div>
+
+<div class="card">
+    <h2>Child Selector</h2>
+    <span>This is a direct child span element.</span>
+</div>
+
+<div class="card">
+    <h3>Hover Effect</h3>
+    <button>Hover Me 🌟</button>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Learning Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Dancing Script', cursive;
+        background-image: url('bg3.jpg'); 
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    .sidebar {
+        position: fixed;
+        width: 240px;
+        height: 100vh;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(12px);
+        padding: 20px;
+        overflow-y: auto;
+    }
+
+    .logo {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 30px;
+        transition: 0.3s;
+    }
+
+    .logo:hover {
+        transform: scale(1.1);
+        color: #ff6f61;
+    }
+
+    .dropdown {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 10px;
+        font-size: 18px;
+        text-align: left;
+        cursor: pointer;
+        color: white;
+        transition: all 0.3s ease;
+    }
+
+    .dropdown:hover {
+        color: #ff6f61;
+        transform: translateX(5px);
+    }
+
+    .submenu {
+        display: none;
+        margin-left: 10px;
+    }
+
+    .submenu a {
+        display: block;
+        padding: 5px;
+        text-decoration: none;
+        color: white;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    .submenu a:hover {
+        color: #ff6f61;
+        transform: translateX(8px);
+    }
+
+    .show {
+        display: block;
+    }
+
+    .content {
+        margin-left: 260px;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+        text-shadow: 3px 3px 12px rgba(0,0,0,0.6);
+        transition: 0.4s;
+    }
+
+    .hero h1:hover {
+        transform: scale(1.05);
+        color: #ffd700;
+    }
+
+    .hero p {
+        font-size: 22px;
+        margin-top: 10px;
+        transition: 0.3s;
+    }
+
+    .hero p:hover {
+        color: #ff6f61;
+    }
+
+    footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        background: rgba(0,0,0,0.7);
+        color: white;
+        transition: 0.3s;
+        z-index: 10;
+    }
+
+    footer:hover {
+        background: rgba(0,0,0,0.9);
+    }
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <h2 class="logo">My LearningHub</h2>
+
+    <button class="dropdown">HTML</button>
+    <div class="submenu">
+        <a href="list.html">List</a>
+        <a href="regis.html">Registration Form</a>
+        <a href="transition.html">Transition</a>
+        <a href="use.html">Use</a>
+        <a href="Newpage.html">New Page</a>
+        <a href="assignment.html">Assignment</a>
+    </div>
+
+    <button class="dropdown">CSS</button>
+    <div class="submenu">
+        <a href="style.html">Style 1</a>
+        <a href="style3.html">Style 3</a>
+        <a href="selectors.html">Selectors</a>
+    </div>
+
+    <button class="dropdown">JavaScript</button>
+    <div class="submenu">
+        <a href="calculator.html">Calculator</a>
+        <a href="game.html">Mini Game</a>
+        <a href="GUESSDOB.html">Guess DOB</a>
+        <a href="event.html">Event Handlers</a>
+        <a href="js.html">JS Basics</a>
+        <a href="array.html">Array Practice</a>
+    </div>
+
+    <button class="dropdown">Bootstrap</button>
+    <div class="submenu">
+        <a href="boot.html">Bootstrap Page</a>
+        <a href="boot2.html">Bootstrap Advanced</a>
+        <a href="Hello Bootstrap.html">Hello Bootstrap</a>
+    </div>
+</div>
+
+<div class="content">
+    <div class="hero">
+        <h1>Welcome to My Learning Hub</h1>
+        <p>These all are my practises</p>
+    </div>
+</div>
+
+<footer>© 2026 LearnHub | Designed by Polaki Srichethana</footer>
+
+<script>
+let dropdowns = document.querySelectorAll(".dropdown");
+
+dropdowns.forEach(btn => {
+    btn.onclick = () => {
+        dropdowns.forEach(b => {
+            if(b !== btn){
+                b.nextElementSibling.classList.remove("show");
+            }
+        });
+        btn.nextElementSibling.classList.toggle("show");
+    }
+});
+</script>
+
+</body> 
+</html>

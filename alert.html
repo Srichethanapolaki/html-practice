@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    hr { margin: 20px 0; }
+    .res { color: red; font-weight: bold; }
+    table, th, td { border: 1px solid black; border-collapse: collapse; padding: 5px; }
+  </style>
+</head>
+<body>
+
+  <h2>1. Alert</h2>
+  <input type="text" id="t1">
+  <button onclick="alert(document.getElementById('t1').value)">Show</button>
+  <hr>
+
+  <h2>2. Multiply</h2>
+  <input type="number" id="n1"> * <input type="number" id="n2">
+  <button onclick="multiply()">Result</button>
+  <hr>
+
+  <h2>3. Even/Odd</h2>
+  <input type="number" id="n3">
+  <button onclick="check()">Check</button>
+  <hr>
+
+  <h2>4. "Hi" Loop</h2>
+  <input type="number" id="n4">
+  <button onclick="printHi()">Loop</button>
+  <hr>
+
+  <h2>5. Stars (innerHTML)</h2>
+  <input type="number" id="n5">
+  <button onclick="printStars()">Print Stars</button>
+  <div id="starDisplay" style="font-family:monospace; color:blue;"></div>
+  <hr>
+
+  <h2>6. Text (innerHTML)</h2>
+  <input type="text" id="n6">
+  <button onclick="useHTML()">Update Page</button>
+  <p id="displayText" style="color: green;"></p>
+  <hr>
+
+  <h2>7. 2*2 Squares in Triangle</h2>
+  <input type="number" id="baseInput" placeholder="enter Base">
+  <button onclick="calculateSquares()">Calculate</button>
+  <p>Total 2x2 Squares: <span id="squareResult" class="res">0</span></p>
+  <hr>
+
+  <h2>8. Table</h2>
+  <p>Enter number of rows:</p>
+  <input type="number" id="rowInput" placeholder="rows...">
+  <button onclick="generateTable()">Create Table</button>
+  <div id="tableContainer"></div>
+  <hr>
+
+  <h2>9. Sum of Natural Numbers (Recursion)</h2>
+  <input type="number" id="n9" placeholder="Enter N">
+  <button onclick="runRecursion()">Calculate Sum</button>
+  <p>Recursive Sum: <span id="recResult" class="res">0</span></p>
+
+  <script>
+    function multiply() {
+      var res = Number(document.getElementById('n1').value) * Number(document.getElementById('n2').value);
+      alert(res);
+    }
+
+    function check() {
+      var v = Number(document.getElementById('n3').value);
+      alert(v % 2 === 0 ? "Even" : "Odd");
+    }
+
+    function printHi() {
+      var n = Number(document.getElementById('n4').value);
+      var s = "";
+      for (var i = 0; i < n; i++) { s += "hi "; }
+      alert(s);
+    }
+
+    function printStars() {
+      var r = Number(document.getElementById('n5').value);
+      var out = "";
+      for (var i = 1; i <= r; i++) {
+        for (var j = 1; j <= i; j++) { out += "*"; }
+        out += "<br>";
+      }
+      document.getElementById('starDisplay').innerHTML = out;
+    }
+
+    function useHTML() {
+      document.getElementById('displayText').innerHTML = document.getElementById('n6').value;
+    }
+
+    function calculateSquares() {
+      var b = Number(document.getElementById('baseInput').value);
+      if (b < 4) {
+        document.getElementById('squareResult').innerHTML = 0;
+      } else {
+        var n = Math.floor((b - 2) / 2);
+        var total = (n * (n + 1)) / 2;
+        document.getElementById('squareResult').innerHTML = total;
+      }
+    }
+
+    function generateTable() {
+      var num = Number(document.getElementById('rowInput').value);
+      var tableHTML = "<table><tr><th>Roll No</th></tr>";
+      for (var i = 1; i <= num; i++) {
+        tableHTML += "<tr><td>" + i + "</td></tr>";
+      }
+      tableHTML += "</table>";
+      document.getElementById('tableContainer').innerHTML = tableHTML;
+    } 
+
+    function sum(n) {
+      if (n <= 1) { return n; }
+      return n + sum(n - 1);
+    }
+
+    function runRecursion() {
+      var input = Number(document.getElementById('n9').value);
+      if (input < 0) {
+        document.getElementById('recResult').innerHTML = "Enter a positive number";
+      } else {
+        var result = sum(input);
+        document.getElementById('recResult').innerHTML = result;
+      }
+    }
+  </script>
+
+</body>
+</html>

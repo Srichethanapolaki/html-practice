@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Function Stack Test</title>
+    <style>
+        body { font-family: monospace; padding: 20px; line-height: 1.5; }
+        #demo { 
+            border: 2px solid #333; 
+            padding: 15px; 
+            background: #f9f9f9; 
+            display: inline-block; 
+            min-width: 250px; 
+        }
+        button { margin-bottom: 10px; cursor: pointer; padding: 5px 15px; }
+    </style>
+</head>
+<body>
+
+    <button onclick="test1()">Run Function Test</button>
+    <div id="demo">Results will appear here...</div>
+
+    <script>
+        // 1. Corrected getElementById (Capital I) and added missing quote
+        let output = document.getElementById('demo'); 
+
+        function test2() {
+            // 2. Added proper curly braces {} and corrected variable names
+            output.innerHTML += '<br>test2 started!';
+            output.innerHTML += '<br>test2 finished!';
+        }
+
+        function test1() {
+            // Clear previous results and start test1
+            output.innerHTML = 'test1 started!';
+            
+            // 3. This calls test2, which must finish before test1 continues
+            test2();
+
+            output.innerHTML += '<br>test1 finished!';
+        }
+    </script>
+
+</body>
+</html>

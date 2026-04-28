@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html# -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Hello Bootstrap</title>
+
+    <link href="./Hello Bootstrap_files/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+
+
+<h1 class="text-dark">Chethana</h1>
+<p class="text-muted">Chethana </p>
+<p class="text-success">Chethana </p>
+<p class="text-secondary">Chethana </p>
+<p class="text-warning">Chethana </p>
+<p class="text-primary">Chethana </p>
+<h1 class="bg-primary text-white p-2" primary="" background<="" p="">
+ <p class="bg-secondary text-white p-2">Secondary background (gray)</p>
+<p class="bg-dark text-white p-2">Dark background</p>
+ <p class="bg-light text-dark p-2">Light background</p>
+
+  </h1><h1> Hello world</h1>
+<div class="container mt-4">
+
+    <h2 class="text-center mb-4">Bootstrap Table Examples</h2>
+   
+    <h4>1. Basic Table</h4>
+    <table class="table">
+        <tbody><tr>
+            <th>Name</th><th>Course</th>
+        </tr>
+        <tr><td>Chethana</td><td>Java</td></tr>
+        <tr><td>Pandu</td><td>C</td></tr>
+    </tbody></table>
+
+    <!-- Striped Table -->
+    <h4>2. Striped Rows</h4>
+    <table class="table table-striped">
+        <tbody><tr>
+            <th>Name</th><th>Course</th>
+        </tr>
+        <tr><td>Pavan</td><td>Python</td></tr>
+        <tr><td>Geetika</td><td>C++</td></tr>
+    </tbody></table>
+
+    
+    <h4>3. Bordered Table</h4>
+    <table class="table table-bordered">
+        <tbody><tr>
+            <th>Name</th><th>Course</th>
+        </tr>
+        <tr><td>Chethana</td><td>Java</td></tr>
+        <tr><td>Pandu</td><td>C</td></tr>
+    </tbody></table>
+
+
+    <h4>4. Hover Rows</h4>
+    <table class="table table-hover">
+        <tbody><tr>
+            <th>Name</th><th>Course</th>
+        </tr>
+        <tr><td>Pavan</td><td>Python</td></tr>
+        <tr><td>Geetika</td><td>C++</td></tr>
+    </tbody></table>
+
+    
+    <h4>5. Combined (Striped + Bordered + Hover)</h4>
+    <table class="table table-striped table-bordered table-hover">
+        <tbody><tr>
+            <th>Name</th><th>Course</th>
+        </tr>
+        <tr><td>Chethana</td><td>Java</td></tr>
+        <tr><td>Pandu</td><td>C</td></tr>
+        <tr><td>Pavan</td><td>Python</td></tr>
+        <tr><td>Geetika</td><td>C++</td></tr>
+    </tbody></table>
+
+    
+    <h4>6. Responsive Table</h4>
+    <div class="table-responsive">
+        <table class="table table-bordered">
+            <tbody><tr>
+                <th>Name</th><th>Age</th><th>Class</th><th>ID</th><th>Course</th>
+            </tr>
+            <tr>
+                <td>Chethana</td><td>20</td><td>3rd Year</td><td>101</td><td>Java</td>
+            </tr>
+            <tr>
+                <td>Pandu</td><td>21</td><td>3rd Year</td><td>102</td><td>C</td>
+            </tr>
+
+        </tbody></table>
+<table class="table table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Chethana</td>
+            <td>Java</td>
+            <td><span class="badge bg-success">Active</span></td>
+        </tr>
+
+        <tr>
+            <td>Pandu</td>
+            <td>C</td>
+            <td><span class="badge bg-warning">Pending</span></td>
+        </tr>
+
+        <tr>
+            <td>Pavan</td>
+            <td>Python</td>
+            <td><span class="badge bg-danger text-dark">Inactive</span></td>
+        </tr>
+    </tbody>
+</table>
+<span class="badge bg-primary">New</span> 
+<button type="button" class="btn btn-success"> updates <span class="badge bg-primary">New</span>  </button>
+    </div>
+
+
+</div>
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Accordion Item #1
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Accordion Item #2
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Accordion Item #3
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        ...
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/..." class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <div class="card-body">
+    <h5 class="card-title">Coding Test</h5>
+    <h6 class="card-subtitle mb-2 text-body-secondary">Exam Portal</h6>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html#" class="card-link"> Review link</a>
+    <a href="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html#" class="card-link">Submission  link</a>
+  </div>
+</div>
+<div id="carouselExample" class="carousel slide">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item">
+      <img src="./Hello Bootstrap_files/cutee.jpg" class="d-block w-100" alt="">
+    </div>
+
+    <div class="carousel-item">
+      <img src="./Hello Bootstrap_files/amazing.avif" class="d-block w-100" alt="">
+    </div>
+
+    <div class="carousel-item">
+      <img src="./Hello Bootstrap_files/baby.jpg" class="d-block w-100" alt="">
+    </div>
+
+    <div class="carousel-item active">
+      <img src="./Hello Bootstrap_files/bubu.gif" class="d-block w-100" alt="">
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+<div class="list-group">
+  <a href="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html#" class="list-group-item list-group-item-action active">
+    Top
+  </a>
+  <a href="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html#" class="list-group-item list-group-item-action">Top</a>
+  <a href="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html#" class="list-group-item list-group-item-action">Top</a>
+  <a href="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html#" class="list-group-item list-group-item-action">Top </a>
+  <a href="file:///C:/Users/cheth/OneDrive/Desktop/Html%20Practise/boot.html#" class="list-group-item list-group-item-action disabled">Top</a>
+</div>
+
+<script src="./Hello Bootstrap_files/bootstrap.bundle.min.js.download"></script>
+
+</div></body></html>

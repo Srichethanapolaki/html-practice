@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Word Sorter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light p-5">
+    <div class="card mx-auto shadow-sm" style="max-width:400px;">
+        <div class="card-body">
+            <input type="text" id="ip" class="form-control mb-2" placeholder="Enter sentence">
+            <button onclick="test()" class="btn btn-primary w-100">Sort & Check Type</button>
+            <div id="op" class="mt-3 fw-bold text-secondary"></div>
+            <div id="tp" class="mt-2 small text-muted"></div>
+        </div>
+    </div>
+
+<script>
+function test(){
+    var str = document.getElementById("ip").value;
+    var op = document.getElementById("op");
+    var tp = document.getElementById("tp");
+    
+    // Split, Sort, and Join
+    const wordsList = str.split(" ");
+    const words = wordsList.sort();
+    op.innerHTML = words.join(" ");
+
+    // Print types
+    tp.innerHTML = "<b>Types:</b><br>";
+    words.forEach(w => {
+        // typeof returns the data type (string, number, etc.)
+        tp.innerHTML += w + " is a " + (typeof w) + "<br>";
+    });
+}
+</script>
+</body>
+</html>

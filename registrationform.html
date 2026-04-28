@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: lightyellow;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        #main {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 90vh;
+        }
+
+        /* LEFT FORM BOX */
+        #leftBox {
+            width: 45%;
+            background-color: rgba(0,0,0,0.6);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        /* RIGHT EMPTY BOX */
+        #rightBox {
+            width: 45%;
+            height: 80%;
+            background-color: rgba(255,255,255,0.5);
+            border-radius: 15px;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        input, textarea, select {
+            width: 100%;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h1>Registration Form</h1>
+
+<div id="main">
+
+    <!-- LEFT FORM -->
+    <div id="leftBox">
+        <form>
+            <table border="1" cellpadding="10">
+
+                <tr>
+                    <td>Username:</td>
+                    <td><input type="text"></td>
+                </tr>
+
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password"></td>
+                </tr>
+
+                <tr>
+                    <td>Email:</td>
+                    <td><input type="email"></td>
+                </tr>
+
+                <tr>
+                    <td>Address:</td>
+                    <td><textarea rows="3"></textarea></td>
+                </tr>
+
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" name="g"> Male
+                        <input type="radio" name="g"> Female
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Courses:</td>
+                    <td>
+                        <input type="checkbox"> Java
+                        <input type="checkbox"> Python
+                        <input type="checkbox"> C
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Interested In:</td>
+                    <td>
+                        <input type="checkbox"> OS
+                        <input type="checkbox"> DBMS
+                        <input type="checkbox"> DAA
+                        <input type="checkbox"> DWDM
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Department:</td>
+                    <td>
+                        <select>
+                            <option>CSSE</option>
+                            <option>CSE</option>
+                            <option>ECE</option>
+                            <option>EEE</option>
+                            <option>MECH</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>DOB:</td>
+                    <td><input type="date"></td>
+                </tr>
+
+                <tr>
+                    <td>Upload Image:</td>
+                    <td><input type="file"></td>
+                </tr>
+
+                <tr>
+                    <td>Skills:</td>
+                    <td><input type="text"></td>
+                </tr>
+
+                <tr>
+                    <td>Phone Number:</td>
+                    <td><input type="tel"></td>
+                </tr>
+
+                <tr>
+                    <td>OS (1-10):</td>
+                    <td><input type="range" min="1" max="10"></td>
+                </tr>
+
+                <tr>
+                    <td>DBMS (1-10):</td>
+                    <td><input type="range" min="1" max="10"></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+
+            </table>
+        </form>
+    </div>
+
+    <!-- RIGHT EMPTY BOX -->
+    <div id="rightBox"></div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        #header {
+          
+  background-image: url('bga.jpg');
+color:white;
+            height: 15%;
+          border: solid;
+            display: flex;
+          justify-content: center;
+            
+            margin-bottom: 5px;
+           border-radius: 15px;
+ text-shadow: 2px 2px 5px black; 
+        }
+
+#main {
+    background-image: url('rap.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    height: 65%;
+    border: solid;
+    display: flex;
+    justify-content: space-around;   /* space between boxes */
+    align-items: center;             /* center vertically */
+    margin-bottom: 5px;
+    border-radius: 15px;
+}
+
+/* LEFT BOX (login) */
+#mleft {
+    width: 40%;
+    height: 60%;
+    background-color: rgba(0,0,0,0.6);  /* dark transparent */
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* RIGHT EMPTY BOX */
+#mright {
+    width: 40%;
+    height: 60%;
+    background-color: rgba(255,255,255,0.3); /* light transparent */
+    border-radius: 15px;
+} 
+
+
+        #footer {
+ background-image: url('bga.jpg');
+            background-color: lightgray;
+          height: 20%;
+            border: solid;
+           display: flex;
+            justify-content: center;
+           
+              margin-bottom: 5px;
+            border-radius: 15px;
+        }
+  #main h3 {
+    text-shadow: 2px 2px 5px black;
+}

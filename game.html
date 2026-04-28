@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Guess & Win!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: linear-gradient(135deg, #f3e5f5, #fce4ec); height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .game-card { width: 380px; padding: 30px; border-radius: 20px; background: #fff; text-align: center; box-shadow: 0 10px 30px rgba(106, 13, 173, 0.1); }
+        h3 { color: #6a1b9a; font-weight: bold; }
+        .btn-p { background-color: #ab47bc; border: none; color: white; }
+        .btn-p:disabled { background-color: #ccc; }
+        .sparkle { position: absolute; border-radius: 50%; opacity: 0.8; pointer-events: none; animation: fall linear infinite; }
+        @keyframes fall { to { transform: translateY(105vh) rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <div class="game-card">
+        <h3>✨ Guess & Win! ✨</h3>
+        <p class="text-muted small mb-2">Guess the number (1-10) to win <b>₹1000!</b></p>
+        <div class="mb-3"><span id="chances" class="badge rounded-pill px-3 py-2" style="background:#ba68c8">Chances: 3</span></div>
+        <input type="number" id="guessInput" class="form-control mb-3 text-center" placeholder="Enter guess">
+        <button id="btn" onclick="check()" class="btn btn-p w-100 shadow-sm py-2">Try My Luck!</button>
+        <div id="msg" class="mt-3 fw-bold"></div>
+        <button onclick="reset()" class="btn btn-link btn-sm mt-2 text-decoration-none" style="color:#ba68c8">New Game</button>
+    </div>
+    <script>
+        let r=Math.floor(Math.random()*10)+1, c=3;
+        function check(){
+            let g=Number(document.getElementById('guessInput').value), m=document.getElementById('msg'), d=document.getElementById('chances');
+            if(!g || g<1 || g>10){alert("Enter 1-10!"); return;}
+            c--;
+            d.innerHTML="Chances: "+c;
+            if(g===r){
+                m.innerHTML="🎊 JACKPOT! You won ₹1000! 🎊";
+                m.style.color="#8e24aa";
+                document.getElementById('btn').disabled=true;
+                win();
+            } else if(c===0){
+                m.innerHTML="Game Over! The number was "+r;
+                m.style.color="red";
+                document.getElementById('btn').disabled=true;
+            } else {
+                m.innerHTML=g<r?"Too low! 👇":"Too high! 👆";
+                m.style.color="#ce93d8";
+            }
+        }
+        function win(){
+            const clr=['#e1bee7', '#f8bbd0', '#ba68c8', '#f06292'];
+            for(let i=0; i<70; i++){
+                let s=document.createElement('div');
+                s.className='sparkle';
+                let z=Math.random()*8+3;
+                s.style.width=z+'px'; s.style.height=z+'px';
+                s.style.backgroundColor=clr[Math.floor(Math.random()*clr.length)];
+                s.style.left=Math.random()*100+'vw'; s.style.top='-20px';
+                s.style.animationDuration=Math.random()*2+2+'s';
+                document.body.appendChild(s);
+            }
+        }
+        function reset(){
+            location.reload();
+        }
+    </script>
+</body>
+</html>
